@@ -146,7 +146,6 @@ header::before {
   text-align: center;
 }
 
-
 .section-container {
   max-width: var(--max-width);
   margin: auto;
@@ -154,6 +153,7 @@ header::before {
 }
 
 .main-header {
+  margin-top: 2px;
   margin-bottom: 5px;
   font-size: 3rem;
   font-family: "Dancing Script", serif;

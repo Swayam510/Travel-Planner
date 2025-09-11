@@ -41,3 +41,12 @@ bannerImages.forEach((item) => {
   banner.appendChild(duplicateNode);
 });
 
+document.querySelectorAll('.destination-card').forEach(card => {
+    card.addEventListener('click', () => {
+        const destination = card.getAttribute('data-destination');
+        const destinationPageUrl = `./trip-page/${destination}/travel-app-trippage${destination}.html`;
+        window.location.href = destinationPageUrl;
+    });
+});
+
+
