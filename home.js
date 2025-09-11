@@ -13,3 +13,31 @@ ScrollReveal().reveal(".header-content h1", {
   ...scrollRevealOption,
   delay: 1000,
 });
+
+ScrollReveal().reveal(".destination-card", {
+  ...scrollRevealOption,
+  interval: 500,
+});
+
+ScrollReveal().reveal(".about__content .about__header", {
+  ...scrollRevealOption,
+});
+ScrollReveal().reveal(".about__content .about__description", {
+  ...scrollRevealOption,
+  delay: 500,
+});
+
+ScrollReveal().reveal(".tour__card", {
+  ...scrollRevealOption,
+  interval: 500,
+});
+
+const banner = document.querySelector(".banner__wrapper");
+const bannerImages = Array.from(banner.children);
+
+bannerImages.forEach((item) => {
+  const duplicateNode = item.cloneNode(true);
+  duplicateNode.setAttribute("aria-hidden", true);
+  banner.appendChild(duplicateNode);
+});
+
