@@ -6,7 +6,7 @@ const packages = [
 		locations: "Zurich, Paris, Engelberg",
 		cost: 289439,
 		label: "Group Tour",
-		image: "https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&w=800&q=80"
+		image: "https://images.unsplash.com/photo-1546072921-51e1a830f091?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8ZW5nZWxiZXJnfGVufDB8fDB8fHww"
 	},
 	{
 		title: "Budget Swiss Paris Group Departure",
@@ -14,7 +14,7 @@ const packages = [
 		locations: "Zurich, Paris",
 		cost: 164415,
 		label: "Group Tour",
-		image: "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=800&q=80"
+		image: "https://images.unsplash.com/photo-1620563092215-0fbc6b55cfc5?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8enVyaWNofGVufDB8fDB8fHww"
 	},
 	{
 		title: "Rhine Falls & Mount Titlis Explorer",
@@ -22,7 +22,7 @@ const packages = [
 		locations: "Zurich, Rhine Falls, Mount Titlis",
 		cost: 210000,
 		label: "Guided Tour",
-		image: "https://images.unsplash.com/photo-1502086223501-7ea6ecd79368?auto=format&fit=crop&w=800&q=80"
+		image: "https://images.unsplash.com/photo-1729506712731-9b80d00a4a0d?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8cmhpbmUlMjBmYWxsc3xlbnwwfHwwfHx8MA%3D%3D"
 	},
 	{
 		title: "Zurich City & Lake Lucerne Experience",
@@ -30,7 +30,7 @@ const packages = [
 		locations: "Zurich, Lake Lucerne",
 		cost: 135000,
 		label: "Customized",
-		image: "https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=800&q=80"
+		image: "https://images.unsplash.com/photo-1517664604184-9c1d2962d0a6?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8bGFrZSUyMGx1Y2VybmV8ZW58MHx8MHx8fDA%3D%3D"
 	},
 	{
 		title: "Swiss Alps Adventure",
@@ -38,7 +38,7 @@ const packages = [
 		locations: "Zurich, Interlaken, Zermatt",
 		cost: 355000,
 		label: "Group Tour",
-		image: "https://images.unsplash.com/photo-1464983953574-0892a716854b?auto=format&fit=crop&w=800&q=80"
+		image: "https://images.unsplash.com/photo-1605825831039-8b6b4199b04a?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8aW50ZXJsYWtlbnxlbnwwfHwwfHx8MA%3D%3D"
 	},
 	{
 		title: "Zurich & Geneva Highlights",
@@ -46,7 +46,7 @@ const packages = [
 		locations: "Zurich, Geneva",
 		cost: 245000,
 		label: "Guided Tour",
-		image: "https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?auto=format&fit=crop&w=800&q=80"
+		image: "https://plus.unsplash.com/premium_photo-1742457702508-c351f0436770?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8Z2VuZXZhfGVufDB8fDB8fHww"
 	}
 ];
 
