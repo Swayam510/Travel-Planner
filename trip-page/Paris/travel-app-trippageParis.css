@@ -184,6 +184,16 @@ p, span, label, input, select, button,
 	position: relative;
 	overflow: hidden;
 	padding: 0;
+	opacity: 0.92;
+    transform: scale(0.98);
+    visibility: visible;
+    transition: all 1s cubic-bezier(0.5, 0, 0, 1), opacity 1s cubic-bezier(0.5, 0, 0, 1), transform 1s cubic-bezier(0.5, 0, 0, 1);
+}
+.package-card:hover {
+	opacity: 1;
+	transform: scale(1.04);
+	visibility: visible;
+	box-shadow: 0 0 24px 0 #d32f2f, 0 4px 16px rgba(0,0,0,0.08);
 }
 .package-image {
 	width: 100%;
